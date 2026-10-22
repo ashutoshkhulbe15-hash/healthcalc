@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { CATEGORIES, TOOLS, getCategoryBySlug } from "@/lib/data";
+import { CATEGORIES, TOOLS, getCategoryBySlug, resourceLabel } from "@/lib/data";
 
 export default function ToolsPage() {
   const [activeCat, setActiveCat] = useState("All");
@@ -13,7 +13,7 @@ export default function ToolsPage() {
       <section className="relative overflow-hidden" style={{ background: "linear-gradient(145deg, #F0FDFA 0%, #ECFDF5 40%, #F0F9FF 100%)" }}>
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: "linear-gradient(#0F766E 1px, transparent 1px), linear-gradient(90deg, #0F766E 1px, transparent 1px)", backgroundSize: "40px 40px" }} />
         <div className="relative max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-12 pt-8 pb-10">
-          <h1 className="text-3xl md:text-[42px] font-extrabold text-slate-900 tracking-tight mb-3">All Health Tools</h1>
+          <h1 className="text-3xl md:text-[42px] font-extrabold text-slate-900 tracking-tight mb-3">Health Tools and Information Guides</h1>
           <p className="text-[16px] text-slate-600 max-w-[520px]">Browse calculators and educational guides by topic. Each page explains its current method and limits.</p>
         </div>
         <div className="h-12" style={{ background: "linear-gradient(to bottom, transparent 0%, #F8FAFC 100%)" }} />
@@ -54,7 +54,7 @@ export default function ToolsPage() {
                   </div>
                   <h3 className="text-[17px] font-bold text-slate-900 mb-2 leading-snug">{t.name}</h3>
                   <p className="text-sm text-slate-500 leading-relaxed mb-3.5">{t.desc}</p>
-                  <span className="text-[13px] font-bold text-brand-600">Calculator + Guide →</span>
+                  <span className="text-[13px] font-bold text-brand-600">{resourceLabel(t.kind)} →</span>
                 </Link>
               );
             })}

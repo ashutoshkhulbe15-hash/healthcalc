@@ -35,7 +35,7 @@ If the form reports an error, check that every field is entered, the calorie tot
 
 The [TDEE Calculator](/fitness/tdee-calculator) is a separate estimate with its own assumptions. Copying a value from it into this form does not remove that estimate's uncertainty or convert it into a personalized intake prescription.
 
-## Macro Splits by Goal: Where to Start
+## Macro Percentages: Understanding the Entered Assumptions
 
 This tool provides no “fat loss,” “muscle gain,” “keto” or “high-protein” presets. A named goal does not supply a verified ratio appropriate for every person with that goal. The examples below demonstrate how the same energy total can be divided differently; they do not rank the splits or identify a preferred starting point.
 
@@ -67,7 +67,7 @@ A percentage depends on the calorie total. At 2,000 kcal, a 20% protein share gi
 
 This tool does not determine whether any example is suitable during illness, kidney disease, pregnancy or a specific training program. Do not substitute its gram output for an individualized recommendation.
 
-## Common Macro Mistakes That Sabotage Results
+## Common Macro Calculation and Interpretation Mistakes
 
 **Mistake 1: Confusing percentages with grams.**
 

@@ -1,68 +1,93 @@
 # ProHealthIt
 
-> Free, evidence-based health calculators paired with 2,000+ word expert articles. Every tool uses peer-reviewed formulas from WHO, NIH, ACOG, and PubMed research. No signup required.
+> Educational health tools and source-linked information. Read each page’s method, population, units and limitations. This is not medical advice or independent clinical validation.
 
-## About
+## Directories
+- [Tools and information guides](https://prohealthit.com/tools)
+- [Guides](https://prohealthit.com/guides)
+- [Articles](https://prohealthit.com/blog)
+- [Author and editorial process](https://prohealthit.com/about)
+- [Medical disclaimer](https://prohealthit.com/disclaimer)
 
-ProHealthIt is a health knowledge site with 34 interactive calculators across pregnancy, fitness, body metrics, mental health, and medical conditions. Each calculator page includes a working tool with visual results plus a comprehensive evidence-based article with cited sources.
+## Listed resources
+- [Pregnancy Weight Gain Calculator](https://prohealthit.com/pregnancy/weight-gain-calculator): Calculation tool. Pre-pregnancy BMI, current gain and total-gain guidance for singletons or twins.
+- [TDEE Estimate](https://prohealthit.com/fitness/tdee-calculator): Calculation tool. Mifflin–St Jeor resting estimate times an explicitly labeled site activity assumption.
+- [BMI Calculator](https://prohealthit.com/body-metrics/bmi-calculator): Calculation tool. Adult BMI from height and weight; screening limitations explained.
+- [Perceived Stress Scale information](https://prohealthit.com/mental-health/stress-level-test): Information guide. PSS permission and interpretation information.
+- [Due Date Calculator](https://prohealthit.com/pregnancy/due-date-calculator): Calculation tool. Estimated delivery date from LMP, conception, or IVF transfer.
+- [Macro Calculator](https://prohealthit.com/fitness/macro-calculator): Calculation tool. Convert your entered calorie total and selected percentages into grams; no diet split is prescribed.
+- [HCG Doubling Time](https://prohealthit.com/pregnancy/hcg-doubling-time-calculator): Calculation tool. Arithmetic hCG change and doubling or halving time; no pregnancy diagnosis.
+- [A1C to Blood Sugar Converter](https://prohealthit.com/conditions/a1c-blood-sugar-converter): Calculation tool. Convert A1C percentage to estimated average blood sugar.
+- [Body Composition Estimate](https://prohealthit.com/fitness/body-fat-calculator): Calculation tool. Apply a documented military circumference equation to entered measurements.
+- [Calorie Difference Calculator](https://prohealthit.com/fitness/calorie-deficit-calculator): Calculation tool. Subtract user-entered calorie values; no target or rate is recommended.
+- [Ovulation Calculator](https://prohealthit.com/pregnancy/ovulation-calculator): Calculation tool. Estimated six-day calendar window with explicit assumptions and limits.
+- [Sleep Quality Calculator](https://prohealthit.com/mental-health/sleep-quality-calculator): Calculation tool. Estimate sleep duration and efficiency from a diary.
+- [Fetal Weight Percentile Guide](https://prohealthit.com/pregnancy/fetal-weight-percentile): Information guide. Understand ultrasound weight percentiles and clinical references.
+- [Protein Intake Reference](https://prohealthit.com/fitness/protein-intake-calculator): Calculation tool. Apply the current U.S. guideline range to an entered weight; not a personal prescription.
+- [BMI Calculator for Teens](https://prohealthit.com/body-metrics/bmi-calculator-teens): Calculation tool. Age and sex-specific BMI percentiles for ages 2-19.
+- [GFR Calculator](https://prohealthit.com/conditions/gfr-calculator): Calculation tool. Estimate kidney function using the CKD-EPI 2021 equation.
+- [Pregnancy Food Guide Search](https://prohealthit.com/pregnancy/safe-food-checker): Guide search. Find source-linked food guidance; preparation and food type matter during pregnancy.
+- [Resting Energy Estimate](https://prohealthit.com/body-metrics/bmr-calculator): Calculation tool. Mifflin–St Jeor estimate for its original healthy adult age range.
+- [One-Rep Max Equations and Limits](https://prohealthit.com/fitness/one-rep-max-calculator): Information guide. Published equations and population limits; no active estimator.
+- [Historical Weight Equations](https://prohealthit.com/body-metrics/ideal-weight-calculator): Calculation tool. Four historical equation outputs; not personal weight targets.
+- [WHO Burnout Guidance](https://prohealthit.com/mental-health/burnout-quiz): Information guide. WHO definition of burnout and occupational scope.
+- [GAD-7 Screening Questionnaire](https://prohealthit.com/mental-health/anxiety-self-assessment): Screening questionnaire. Seven-item symptom screen and its study-specific limits.
+- [Lean Body Mass Equation Estimate](https://prohealthit.com/fitness/lean-body-mass-calculator): Calculation tool. Calculate the Boer equation output with study limits.
+- [Resting Energy Estimate for Women 50–78](https://prohealthit.com/body-metrics/calorie-calculator-women-over-50): Calculation tool. Female Mifflin–St Jeor resting-energy estimate, not a calorie intake target.
+- [Contraction Timer](https://prohealthit.com/pregnancy/contraction-timer): Observation tracker. Record contraction duration and start-to-start intervals; no labor assessment.
+- [Adult ADHD Screening Guidance](https://prohealthit.com/mental-health/adhd-self-assessment): Information guide. Official adult ADHD screening resources and limits.
+- [Anemia Symptoms and Testing](https://prohealthit.com/conditions/anemia-risk-checker): Information guide. Why anemia symptoms need clinical assessment and testing.
+- [Body Frame Size Reference and Limits](https://prohealthit.com/body-metrics/body-frame-size-calculator): Information guide. MedlinePlus wrist reference and limits; no frame category calculated.
+- [Teen Nutrition Guidance](https://prohealthit.com/body-metrics/tdee-calculator-teens): Information guide. NIDDK and Canadian teen nutrition guidance; no calorie target.
+- [Protein Reference for Healthy Older Adults](https://prohealthit.com/body-metrics/protein-needs-seniors): Calculation tool. ESPEN European population guidance; arithmetic range, not a personal prescription.
+- [Adult eGFR Equation Calculator](https://prohealthit.com/conditions/kidney-function-calculator): Calculation tool. Calculate an adult CKD-EPI 2021 eGFR estimate; no diagnosis or treatment guidance.
+- [PCOS Nutrition Guidance](https://prohealthit.com/fitness/macro-calculator-pcos): Information guide. Evidence-based guidance on diet composition for PCOS.
+- [IVF Due Date Calculator](https://prohealthit.com/pregnancy/ivf-due-date-calculator): Calculation tool. Due date from IVF transfer — 3-day or 5-day, fresh or FET.
+- [WHO Baby Weight-for-age Percentile](https://prohealthit.com/pregnancy/baby-growth-percentile): Calculation tool. WHO daily weight-for-age reference from birth to five years; local clinical chart guidance may differ.
+- [Sleep Calculator](https://prohealthit.com/mental-health/sleep-calculator): Calculation tool. Plan bedtime using wake time and desired sleep duration.
+- [Cholesterol Ratio Calculator](https://prohealthit.com/conditions/cholesterol-ratio-calculator): Calculation tool. TC/HDL, LDL/HDL, and triglyceride/HDL ratios.
+- [Waist-to-Hip Ratio](https://prohealthit.com/body-metrics/waist-to-hip-ratio-calculator): Calculation tool. Waist divided by hip circumference; measurement limits explained.
+- [Vitamin D Calculator](https://prohealthit.com/conditions/vitamin-d-calculator): Calculation tool. US age-based recommended total intake reference.
+- [Thyroid Function Calculator](https://prohealthit.com/conditions/thyroid-function-calculator): Calculation tool. Compare values with your own laboratory reference intervals.
+- [EPDS information](https://prohealthit.com/mental-health/postpartum-depression-screening): Information guide. Screening limits, source information and reproduction conditions.
 
-## Calculators
+## Further reading
+- [BMI and Body-Fat Percentage](https://prohealthit.com/blog/bmi-vs-body-fat-which-matters)
+- [Stress and the Body](https://prohealthit.com/blog/how-stress-affects-body)
+- [Pregnancy Nutrition: Reference Intakes and Limits](https://prohealthit.com/blog/pregnancy-nutrition-guide)
+- [Pregnancy Weight Gain: Guidance and Limits](https://prohealthit.com/blog/pregnancy-weight-gain-science)
+- [How Much Protein? U.S. Guidance and Exercise Research](https://prohealthit.com/blog/protein-how-much-you-need)
+- [8 DPO Pregnancy Test — What an Early Result Means](https://prohealthit.com/guides/8-dpo-pregnancy-test)
+- [Anxiety vs Stress](https://prohealthit.com/guides/anxiety-vs-stress-difference)
+- [Blood Sugar Tests: Diagnostic Ranges and Limits](https://prohealthit.com/guides/blood-sugar-levels-by-age)
+- [BMR vs TDEE — What Each Number Means](https://prohealthit.com/guides/bmr-vs-tdee-difference)
+- [Drinks During Pregnancy: Caffeine, Alcohol and Juice](https://prohealthit.com/guides/drinks-pregnancy)
+- [Everyday Food Handling During Pregnancy](https://prohealthit.com/guides/everyday-foods-pregnancy)
+- [Fish and Seafood During Pregnancy: FDA/EPA Categories](https://prohealthit.com/guides/fish-seafood-pregnancy)
+- [hCG Levels by Week: Reference Examples and Limits](https://prohealthit.com/guides/hcg-levels-by-week)
+- [Resting Heart Rate by Age: References](https://prohealthit.com/guides/healthy-resting-heart-rate-by-age)
+- [Measuring Body Fat at Home](https://prohealthit.com/guides/how-to-measure-body-fat-at-home)
+- [Keto Macro Calculator: Understanding the Arithmetic](https://prohealthit.com/guides/keto-macros-how-to-calculate)
+- [Meat and Deli Foods During Pregnancy: Preparation Guide](https://prohealthit.com/guides/meat-deli-pregnancy)
+- [GFR by Age: Understanding eGFR](https://prohealthit.com/guides/normal-gfr-by-age)
+- [Understanding Total Daily Energy Expenditure](https://prohealthit.com/blog/understanding-tdee-complete-guide)
+- [Pregnancy Weight Gain by Trimester: Reference Rates](https://prohealthit.com/guides/pregnancy-weight-gain-by-trimester)
+- [Prodromal Labor: Contractions and When to Call](https://prohealthit.com/guides/prodromal-labor)
+- [Spotting Around Ovulation: Causes and When to Seek Advice](https://prohealthit.com/guides/spotting-during-ovulation)
+- [What A1C Level Is in the Diabetes Range?](https://prohealthit.com/guides/what-a1c-is-diabetic)
+- [Can I Drink Alcohol During Pregnancy?](https://prohealthit.com/pregnancy/safe-food/alcohol)
+- [Blue Cheese During Pregnancy: Heating and Guidance](https://prohealthit.com/pregnancy/safe-food/blue-cheese)
+- [Cod During Pregnancy](https://prohealthit.com/pregnancy/safe-food/cod)
+- [Coffee and Caffeine During Pregnancy](https://prohealthit.com/pregnancy/safe-food/coffee)
+- [Eggs During Pregnancy: Cooking and Handling](https://prohealthit.com/pregnancy/safe-food/eggs)
+- [Matcha During Pregnancy: Caffeine Guidance](https://prohealthit.com/pregnancy/safe-food/matcha)
+- [Peanut Butter During Pregnancy](https://prohealthit.com/pregnancy/safe-food/peanut-butter)
+- [Pre-Made Salads During Pregnancy: Product and Handling](https://prohealthit.com/pregnancy/safe-food/pre-made-salads)
+- [Salmon During Pregnancy](https://prohealthit.com/pregnancy/safe-food/salmon)
+- [Soft Cheese During Pregnancy: Type and Preparation](https://prohealthit.com/pregnancy/safe-food/soft-cheese)
+- [Steak During Pregnancy: Cooking Temperature and Rest](https://prohealthit.com/pregnancy/safe-food/steak)
+- [Sushi During Pregnancy: Raw and Cooked Fish](https://prohealthit.com/pregnancy/safe-food/sushi)
+- [Tuna During Pregnancy: FDA/EPA Categories](https://prohealthit.com/pregnancy/safe-food/tuna)
 
-### Pregnancy
-- [Pregnancy Weight Gain Calculator](https://prohealthit.com/pregnancy/weight-gain-calculator): Week-by-week tracking based on IOM 2009 guidelines with visual trajectory chart and BMI-adjusted ranges.
-- [Due Date Calculator](https://prohealthit.com/pregnancy/due-date-calculator): Estimated delivery date from LMP, conception date, or IVF transfer. Includes trimester milestones.
-- [HCG Doubling Time Calculator](https://prohealthit.com/pregnancy/hcg-doubling-time-calculator): Calculate HCG doubling time from two blood test results with normal range interpretation.
-- [Ovulation Calculator](https://prohealthit.com/pregnancy/ovulation-calculator): Predict fertile window and ovulation day based on cycle length with conception probability data.
-- [Fetal Weight Percentile](https://prohealthit.com/pregnancy/fetal-weight-percentile): Compare baby's weight to WHO growth standards with SGA/LGA classification.
-- [Safe Food Checker](https://prohealthit.com/pregnancy/safe-food-checker): Searchable database of 25+ foods with safe/caution/avoid ratings based on ACOG and FDA guidelines.
-- [Fish & Seafood During Pregnancy](https://prohealthit.com/guides/fish-seafood-pregnancy): Complete species-by-species guide with FDA mercury categories, weekly limits, and safe cooking temperatures.
-- [Meat & Deli During Pregnancy](https://prohealthit.com/guides/meat-deli-pregnancy): The 165°F rule for ready-to-eat meats, plus liver vitamin A limits, deli salads, jerky, and nitrates.
-- [Drinks During Pregnancy](https://prohealthit.com/guides/drinks-pregnancy): Caffeine budgets across all sources, green tea EGCG, safe vs unsafe herbal teas, kombucha, and energy drinks.
-- [Everyday Foods in Pregnancy](https://prohealthit.com/guides/everyday-foods-pregnancy): Myths vs real risks for pineapple, papaya, honey, tofu, chocolate, sprouts, hummus, and yogurt.
-- [Contraction Timer](https://prohealthit.com/pregnancy/contraction-timer): Track contraction frequency and duration with 5-1-1 pattern detection.
-- [IVF Due Date Calculator](https://prohealthit.com/pregnancy/ivf-due-date-calculator): Due date from IVF transfer — supports 3-day and 5-day embryos, fresh and FET.
-- [Baby Growth Percentile](https://prohealthit.com/pregnancy/baby-growth-percentile): WHO growth standards for weight from birth to 5 years.
-
-### Fitness
-- [TDEE Calculator](https://prohealthit.com/fitness/tdee-calculator): Total Daily Energy Expenditure using Mifflin-St Jeor equation with activity multipliers.
-- [Macro Calculator](https://prohealthit.com/fitness/macro-calculator): Personalized protein/carbs/fat targets for weight loss, muscle building, keto, and more.
-- [Calorie Deficit Calculator](https://prohealthit.com/fitness/calorie-deficit-calculator): Optimal daily calorie target with adjustable rate of loss and timeline projection.
-- [Body Fat Calculator](https://prohealthit.com/fitness/body-fat-calculator): U.S. Navy circumference method with lean vs fat mass visualization.
-- [Protein Intake Calculator](https://prohealthit.com/fitness/protein-intake-calculator): Daily protein needs based on weight, activity level, and goals (muscle gain, fat loss, elderly).
-- [One Rep Max Calculator](https://prohealthit.com/fitness/one-rep-max-calculator): Estimate 1RM using Brzycki and Epley formulas with percentage-based training chart.
-- [Lean Body Mass Calculator](https://prohealthit.com/fitness/lean-body-mass-calculator): Boer and James formulas with visual lean-to-fat ratio breakdown.
-- [Macro Calculator for PCOS](https://prohealthit.com/fitness/macro-calculator-pcos): PCOS-specific macro splits adjusted by phenotype with metabolic adaptation factor.
-
-### Body Metrics
-- [BMI Calculator](https://prohealthit.com/body-metrics/bmi-calculator): Visual gauge with WHO classification and healthy weight range.
-- [BMI Calculator for Teens](https://prohealthit.com/body-metrics/bmi-calculator-teens): CDC age and sex-specific percentile charts for ages 2-19.
-- [BMR Calculator](https://prohealthit.com/body-metrics/bmr-calculator): Mifflin-St Jeor vs Harris-Benedict side-by-side comparison.
-- [Ideal Weight Calculator](https://prohealthit.com/body-metrics/ideal-weight-calculator): Four formulas compared — Devine, Robinson, Miller, Hamwi — plus BMI range.
-- [Body Frame Size Calculator](https://prohealthit.com/body-metrics/body-frame-size-calculator): Determine small/medium/large frame from wrist circumference and height.
-- [TDEE Calculator for Teens](https://prohealthit.com/body-metrics/tdee-calculator-teens): Growth-adjusted calorie needs for ages 10-19.
-- [Protein Needs for Seniors](https://prohealthit.com/body-metrics/protein-needs-seniors): Daily protein targets for 65+ with sarcopenia prevention guidance.
-- [Calorie Calculator for Women Over 50](https://prohealthit.com/body-metrics/calorie-calculator-women-over-50): Menopause-aware calorie needs with protein targets.
-
-### Mental Health
-- [Stress Level Test](https://prohealthit.com/mental-health/stress-level-test): PSS-10 Perceived Stress Scale — 10-question clinically validated assessment.
-- [Sleep Quality Calculator](https://prohealthit.com/mental-health/sleep-quality-calculator): PSQI-based 7-component sleep quality assessment.
-- [Burnout Quiz](https://prohealthit.com/mental-health/burnout-quiz): 12-question assessment across exhaustion, cynicism, and professional efficacy.
-- [Anxiety Self-Assessment](https://prohealthit.com/mental-health/anxiety-self-assessment): GAD-7 clinically validated 7-question anxiety screening.
-- [ADHD Self-Assessment](https://prohealthit.com/mental-health/adhd-self-assessment): ASRS v1.1 Part A screener (WHO) for adult ADHD.
-
-### Conditions
-- [A1C to Blood Sugar Converter](https://prohealthit.com/conditions/a1c-blood-sugar-converter): Convert A1C percentage to estimated average glucose in mg/dL and mmol/L.
-- [GFR Calculator](https://prohealthit.com/conditions/gfr-calculator): CKD-EPI 2021 race-free equation with CKD stage G1-G5 classification.
-- [Kidney Function Calculator](https://prohealthit.com/conditions/kidney-function-calculator): Detailed CKD staging with action recommendations per stage.
-- [Anemia Risk Checker](https://prohealthit.com/conditions/anemia-risk-checker): Symptom-based weighted screening with 12 indicators.
-
-## Blog Articles
-- [BMI vs Body Fat: Which Matters?](https://prohealthit.com/blog/bmi-vs-body-fat-which-matters)
-- [Understanding TDEE: Complete Guide](https://prohealthit.com/blog/understanding-tdee-complete-guide)
-- [Pregnancy Weight Gain Science](https://prohealthit.com/blog/pregnancy-weight-gain-science)
-- [Pregnancy Nutrition Guide](https://prohealthit.com/blog/pregnancy-nutrition-guide)
-- [How Stress Affects Your Body](https://prohealthit.com/blog/how-stress-affects-body)
-- [Protein: How Much You Need](https://prohealthit.com/blog/protein-how-much-you-need)
-
-## Sources
-All calculators use established, peer-reviewed formulas: Mifflin-St Jeor (TDEE/BMR), IOM 2009 (pregnancy weight gain), WHO growth standards, CKD-EPI 2021 (kidney function), PSS-10 (stress), GAD-7 (anxiety), PSQI (sleep), U.S. Navy method (body fat). Articles cite WHO, NIH, ACOG, ADA, PubMed studies, and major medical references.
+## Scope
+Information guides do not administer a calculator or questionnaire. Calculation outputs and reference ranges are not diagnoses, treatment decisions or personal targets. Source links and regional qualifications are provided on individual pages.

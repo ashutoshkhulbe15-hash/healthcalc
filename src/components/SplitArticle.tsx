@@ -1,3 +1,7 @@
+import Link from "next/link";
+import articles from "@/lib/article-directory.json";
+import { contentDateISO } from "@/lib/content-date";
+import { ArticleSchema } from "./Schema";
 import { MarkdownSection } from "./MarkdownSection";
 import { FAQSchema } from "./Schema";
 import { extractFAQs } from "@/lib/faq";
@@ -12,6 +16,8 @@ export function SplitArticle({
   content: string;
   injections?: Record<number, React.ReactNode>;
 }) {
+  const info=articles.find(a => a.heading === content.match(/^# (.+)$/m)?.[1]);
+  const dateModified=contentDateISO(content.match(/<!--\s*last-updated:\s*([^>]+?)\s*-->/)?.[1]);
   const faqs = extractFAQs(content);
   const headings = extractHeadings(content);
 
@@ -41,7 +47,7 @@ export function SplitArticle({
   const hasTOC = headings.length > 2;
 
   const articleContent = (
-    <article className="mb-8 min-w-0">
+    <article id="article-content" className="mb-8 min-w-0 scroll-mt-20">
       {parts.map((section, i) => (
         <React.Fragment key={i}>
           <div id={getSectionId(section)} className="scroll-mt-24">
@@ -57,6 +63,7 @@ export function SplitArticle({
 
   return (
     <>
+      {info && <ArticleSchema title={info.title} description={info.title} url={info.route} category={info.category} dateModified={dateModified} />}
       {faqs.length > 0 && <FAQSchema faqs={faqs} />}
       {hasTOC ? (
         <div className="flex gap-0" style={{ alignItems: "stretch" }}>
@@ -70,6 +77,7 @@ export function SplitArticle({
       ) : (
         articleContent
       )}
+      {info && <aside aria-label="Related reading" className="my-8 rounded-xl border border-slate-200 bg-white p-5"><h2 className="text-lg font-bold mb-3">Related reading</h2><ul className="space-y-3">{info.related.map(item => <li key={item.route}><Link className="text-brand-700 underline" href={item.route}>{item.title}</Link></li>)}</ul></aside>}
     </>
   );
 }

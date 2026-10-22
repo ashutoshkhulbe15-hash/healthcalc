@@ -137,8 +137,8 @@ export function Navbar() {
                 </svg>
               </button>
 
-              {openMenu === item.label && (
-                <div id={`nav-${item.label.replaceAll(" ", "-")}`} className="absolute top-full left-0 mt-1.5 w-[230px] bg-white rounded-xl shadow-xl shadow-slate-200/60 border border-slate-200 py-1.5 z-50">
+              {(
+                <div hidden={openMenu !== item.label} id={`nav-${item.label.replaceAll(" ", "-")}`} className="absolute top-full left-0 mt-1.5 w-[230px] bg-white rounded-xl shadow-xl shadow-slate-200/60 border border-slate-200 py-1.5 z-50">
                   {item.children.map((child) => (
                     <Link
                       key={child.href}

@@ -72,6 +72,7 @@ export function ArticleSchema({
     ...(dateModified ? { dateModified } : {}),
     author: {
       "@type": "Person",
+      "@id": "https://prohealthit.com/about#author",
       name: "Ash K",
       url: "https://prohealthit.com/about",
       jobTitle: "Health Researcher and Writer",
@@ -86,6 +87,7 @@ export function ArticleSchema({
     },
     publisher: {
       "@type": "Organization",
+      "@id": "https://prohealthit.com/#organization",
       name: "ProHealthIt",
       url: "https://prohealthit.com",
       logo: {
@@ -125,6 +127,7 @@ export function WebPageSchema({
     url: `https://prohealthit.com${url}`,
     publisher: {
       "@type": "Organization",
+      "@id": "https://prohealthit.com/#organization",
       name: "ProHealthIt",
       url: "https://prohealthit.com",
     },

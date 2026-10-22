@@ -25,7 +25,7 @@ FDA's general drink table lists 37 mg for **12 fluid ounces of green tea**. That
 
 If the caffeine amount is unknown, note it as unknown. Writing zero in a tally would change uncertainty into a false measurement. Ask the manufacturer or retailer what amount applies to your actual recipe and serving. FDA encourages consumers to ask retailers about caffeine content. [FDA label and retailer advice](https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much)
 
-## The EGCG Issue: What Most Articles Don't Tell You
+## EGCG and Folate: Limits of the Pregnancy Evidence
 
 Claims about EGCG, folate absorption and supplement timing need more than a plausible laboratory mechanism. The authorities checked for this page do not verify a matcha-specific rule that a two- or three-hour gap from a prenatal vitamin eliminates an interaction in pregnancy. This guide therefore does not prescribe that gap or promise that it makes a drink safe.
 

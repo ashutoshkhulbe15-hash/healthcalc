@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { MedicalDisclaimer } from "./MedicalDisclaimer";
-import { BreadcrumbSchema, ArticleSchema } from "./Schema";
+import { BreadcrumbSchema } from "./Schema";
 import { AuthorByline, SourcesNote } from "./AuthorByline";
 
 type RelatedTool = { title: string; desc: string; href: string; category: string };
@@ -22,7 +22,6 @@ export function BlogPageShell({
   relatedTools,
   url,
   lastUpdated,
-  lastUpdatedISO,
   children,
 }: {
   title: string;
@@ -48,7 +47,6 @@ export function BlogPageShell({
         { name: parentLabel, url: parentHref },
         { name: title },
       ]} />
-      {url && <ArticleSchema title={title} description={subtitle} url={url} category={categoryLabel} dateModified={lastUpdatedISO} />}
       {/* Banner */}
       <section
         className="relative overflow-hidden"

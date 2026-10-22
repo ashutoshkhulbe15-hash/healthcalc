@@ -1,3 +1,4 @@
+import { contentDateISO } from "./content-date";
 import fs from "fs";
 import path from "path";
 
@@ -24,10 +25,5 @@ export function getLastUpdated(filename: string): string | undefined {
  * ISO date for schema dateModified, derived from the same marker.
  */
 export function getLastUpdatedISO(filename: string): string | undefined {
-  const display = getLastUpdated(filename);
-  if (!display) return undefined;
-  // Month-only legacy markers have no known day; do not invent a structured date.
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(display)) return undefined;
-  const parsed=new Date(`${display}T00:00:00Z`);
-  return !isNaN(parsed.getTime()) && parsed.toISOString().startsWith(display) ? parsed.toISOString() : undefined;
+  return contentDateISO(getLastUpdated(filename));
 }

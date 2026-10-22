@@ -1,0 +1,1422 @@
+[
+  {
+    "file": "35-bmi-vs-body-fat-which-matters.md",
+    "heading": "BMI vs Body Fat Percentage: What Each Tells You",
+    "route": "/blog/bmi-vs-body-fat-which-matters",
+    "title": "BMI and Body-Fat Percentage",
+    "category": "blog",
+    "related": [
+      {
+        "route": "/body-metrics/bmi-calculator-teens",
+        "title": "BMI Calculator for Children and Teens"
+      },
+      {
+        "route": "/fitness/body-fat-calculator",
+        "title": "Body Composition Estimate"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "39-how-stress-affects-body.md",
+    "heading": "How Stress Affects Your Body: NIH Evidence and Its Limits",
+    "route": "/blog/how-stress-affects-body",
+    "title": "Stress and the Body",
+    "category": "blog",
+    "related": [
+      {
+        "route": "/guides/anxiety-vs-stress-difference",
+        "title": "Anxiety vs Stress"
+      },
+      {
+        "route": "/mental-health/burnout-quiz",
+        "title": "WHO Burnout Definition and Guidance"
+      },
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      }
+    ]
+  },
+  {
+    "file": "38-pregnancy-nutrition-guide.md",
+    "heading": "Pregnancy Nutrition Guide: Intake References, Supplements and Food Safety",
+    "route": "/blog/pregnancy-nutrition-guide",
+    "title": "Pregnancy Nutrition: Reference Intakes and Limits",
+    "category": "blog",
+    "related": [
+      {
+        "route": "/blog/pregnancy-weight-gain-science",
+        "title": "Pregnancy Weight Gain: Guidance and Limits"
+      },
+      {
+        "route": "/pregnancy/weight-gain-calculator",
+        "title": "Pregnancy Weight Gain Calculator"
+      }
+    ]
+  },
+  {
+    "file": "37-pregnancy-weight-gain-science.md",
+    "heading": "The Science of Pregnancy Weight Gain: Reference Ranges and Limits",
+    "route": "/blog/pregnancy-weight-gain-science",
+    "title": "Pregnancy Weight Gain: Guidance and Limits",
+    "category": "blog",
+    "related": [
+      {
+        "route": "/guides/pregnancy-weight-gain-by-trimester",
+        "title": "Pregnancy Weight Gain by Trimester: Reference Rates"
+      },
+      {
+        "route": "/blog/pregnancy-nutrition-guide",
+        "title": "Pregnancy Nutrition: Reference Intakes and Limits"
+      },
+      {
+        "route": "/pregnancy/weight-gain-calculator",
+        "title": "Pregnancy Weight Gain Calculator"
+      }
+    ]
+  },
+  {
+    "file": "40-protein-how-much-you-need.md",
+    "heading": "How Much Protein Do You Need? Guidance, Context and Calculated Examples",
+    "route": "/blog/protein-how-much-you-need",
+    "title": "How Much Protein? U.S. Guidance and Exercise Research",
+    "category": "blog",
+    "related": [
+      {
+        "route": "/body-metrics/protein-needs-seniors",
+        "title": "Protein Reference for Healthy Older Adults"
+      },
+      {
+        "route": "/fitness/macro-calculator",
+        "title": "Macronutrient Percentage Allocator"
+      }
+    ]
+  },
+  {
+    "file": "15-bmi-calculator-teens.md",
+    "heading": "BMI Calculator for Teens: CDC Age-and-Sex Reference",
+    "route": "/body-metrics/bmi-calculator-teens",
+    "title": "BMI Calculator for Children and Teens",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      },
+      {
+        "route": "/blog/bmi-vs-body-fat-which-matters",
+        "title": "BMI and Body-Fat Percentage"
+      }
+    ]
+  },
+  {
+    "file": "04-bmi-calculator.md",
+    "heading": "BMI Calculator: Adult Body Mass Index, Categories and Limits",
+    "route": "/body-metrics/bmi-calculator",
+    "title": "BMI Calculator",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/fitness/one-rep-max-calculator",
+        "title": "One-repetition maximum estimate information"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator-teens",
+        "title": "BMI Calculator for Children and Teens"
+      }
+    ]
+  },
+  {
+    "file": "28-body-frame-size-calculator.md",
+    "heading": "Body Frame Size: Wrist Reference and Method Limits",
+    "route": "/body-metrics/body-frame-size-calculator",
+    "title": "Body Frame Size Reference and Limits",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/guides/how-to-measure-body-fat-at-home",
+        "title": "Measuring Body Fat at Home"
+      },
+      {
+        "route": "/body-metrics/waist-to-hip-ratio-calculator",
+        "title": "Waist-to-Hip Ratio Calculator"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "18-bmr-calculator.md",
+    "heading": "BMR Calculator: Mifflin\u2013St Jeor Resting Energy Estimate",
+    "route": "/body-metrics/bmr-calculator",
+    "title": "Resting Energy Estimate",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/fitness/tdee-calculator",
+        "title": "Total Daily Energy Expenditure Estimate"
+      },
+      {
+        "route": "/guides/bmr-vs-tdee-difference",
+        "title": "BMR vs TDEE \u2014 What Each Number Means"
+      }
+    ]
+  },
+  {
+    "file": "24-calorie-calculator-women-over-50.md",
+    "heading": "Calorie Calculator for Women Over 50: Resting Energy Estimate",
+    "route": "/body-metrics/calorie-calculator-women-over-50",
+    "title": "Resting Energy Estimate for Women Ages 50\u201378",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/blog/understanding-tdee-complete-guide",
+        "title": "Understanding Total Daily Energy Expenditure"
+      },
+      {
+        "route": "/fitness/calorie-deficit-calculator",
+        "title": "Calorie Difference Calculator"
+      },
+      {
+        "route": "/fitness/tdee-calculator",
+        "title": "Total Daily Energy Expenditure Estimate"
+      }
+    ]
+  },
+  {
+    "file": "20-ideal-weight-calculator.md",
+    "heading": "Ideal Weight Calculator: Four Historical Formulas Compared",
+    "route": "/body-metrics/ideal-weight-calculator",
+    "title": "Historical Weight Equation Comparison",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/body-metrics/waist-to-hip-ratio-calculator",
+        "title": "Waist-to-Hip Ratio Calculator"
+      },
+      {
+        "route": "/fitness/lean-body-mass-calculator",
+        "title": "Lean Body Mass Equation Estimate"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "30-protein-needs-seniors.md",
+    "heading": "Protein Calculator for Seniors: ESPEN Reference and Practical Limits",
+    "route": "/body-metrics/protein-needs-seniors",
+    "title": "Protein Reference for Healthy Older Adults",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/fitness/protein-intake-calculator",
+        "title": "Protein Intake Reference Calculator"
+      },
+      {
+        "route": "/blog/protein-how-much-you-need",
+        "title": "How Much Protein? U.S. Guidance and Exercise Research"
+      },
+      {
+        "route": "/fitness/macro-calculator",
+        "title": "Macronutrient Percentage Allocator"
+      }
+    ]
+  },
+  {
+    "file": "tool-waist-to-hip-ratio-calculator.md",
+    "heading": "Waist-to-Hip Ratio Calculator: Measurement, Arithmetic and Limits",
+    "route": "/body-metrics/waist-to-hip-ratio-calculator",
+    "title": "Waist-to-Hip Ratio Calculator",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/body-metrics/body-frame-size-calculator",
+        "title": "Body Frame Size Reference and Limits"
+      },
+      {
+        "route": "/body-metrics/ideal-weight-calculator",
+        "title": "Historical Weight Equation Comparison"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "29-tdee-calculator-teens.md",
+    "heading": "Teen Energy Needs: Growth, Nutrition and Assessment",
+    "route": "/body-metrics/tdee-calculator-teens",
+    "title": "Teen Energy Needs \u2014 Guidance",
+    "category": "body-metrics",
+    "related": [
+      {
+        "route": "/fitness/calorie-deficit-calculator",
+        "title": "Calorie Difference Calculator"
+      },
+      {
+        "route": "/fitness/tdee-calculator",
+        "title": "Total Daily Energy Expenditure Estimate"
+      }
+    ]
+  },
+  {
+    "file": "12-a1c-blood-sugar-converter.md",
+    "heading": "A1C to Blood Sugar Converter: Understand Your Numbers",
+    "route": "/conditions/a1c-blood-sugar-converter",
+    "title": "A1C Blood Sugar Converter",
+    "category": "conditions",
+    "related": [
+      {
+        "route": "/guides/healthy-resting-heart-rate-by-age",
+        "title": "Resting Heart Rate by Age: References"
+      },
+      {
+        "route": "/guides/what-a1c-is-diabetic",
+        "title": "What A1C Level Is in the Diabetes Range?"
+      }
+    ]
+  },
+  {
+    "file": "27-anemia-risk-checker.md",
+    "heading": "Anemia Risk Checker: Understanding Your Symptoms and When to Seek Testing",
+    "route": "/conditions/anemia-risk-checker",
+    "title": "Anemia Symptoms and Testing",
+    "category": "conditions",
+    "related": [
+      {
+        "route": "/conditions/thyroid-function-calculator",
+        "title": "Thyroid Lab Reference Range Comparison"
+      },
+      {
+        "route": "/conditions/vitamin-d-calculator",
+        "title": "Vitamin D Daily Intake Reference"
+      }
+    ]
+  },
+  {
+    "file": "tool-cholesterol-ratio-calculator.md",
+    "heading": "Cholesterol Ratio Calculator: Arithmetic and Clinical Limits",
+    "route": "/conditions/cholesterol-ratio-calculator",
+    "title": "Cholesterol Ratio Calculator",
+    "category": "conditions",
+    "related": [
+      {
+        "route": "/guides/blood-sugar-levels-by-age",
+        "title": "Blood Sugar Tests: Diagnostic Ranges and Limits"
+      },
+      {
+        "route": "/guides/healthy-resting-heart-rate-by-age",
+        "title": "Resting Heart Rate by Age: References"
+      },
+      {
+        "route": "/conditions/a1c-blood-sugar-converter",
+        "title": "A1C Blood Sugar Converter"
+      }
+    ]
+  },
+  {
+    "file": "16-gfr-calculator.md",
+    "heading": "GFR Calculator: Adult eGFR Assessment (CKD-EPI 2021)",
+    "route": "/conditions/gfr-calculator",
+    "title": "Adult eGFR Calculator",
+    "category": "conditions",
+    "related": [
+      {
+        "route": "/conditions/kidney-function-calculator",
+        "title": "Adult eGFR Equation Calculator"
+      },
+      {
+        "route": "/guides/normal-gfr-by-age",
+        "title": "GFR by Age: Understanding eGFR"
+      }
+    ]
+  },
+  {
+    "file": "31-kidney-function-calculator.md",
+    "heading": "Kidney Function Calculator: Adult eGFR and CKD Assessment",
+    "route": "/conditions/kidney-function-calculator",
+    "title": "Adult eGFR Equation Calculator",
+    "category": "conditions",
+    "related": [
+      {
+        "route": "/guides/normal-gfr-by-age",
+        "title": "GFR by Age: Understanding eGFR"
+      },
+      {
+        "route": "/conditions/gfr-calculator",
+        "title": "Adult eGFR Calculator"
+      }
+    ]
+  },
+  {
+    "file": "tool-thyroid-function-calculator.md",
+    "heading": "Thyroid Function Calculator: Understanding Your TSH Results",
+    "route": "/conditions/thyroid-function-calculator",
+    "title": "Thyroid Lab Reference Range Comparison",
+    "category": "conditions",
+    "related": [
+      {
+        "route": "/conditions/vitamin-d-calculator",
+        "title": "Vitamin D Daily Intake Reference"
+      },
+      {
+        "route": "/conditions/anemia-risk-checker",
+        "title": "Anemia Symptoms and Testing"
+      }
+    ]
+  },
+  {
+    "file": "tool-vitamin-d-calculator.md",
+    "heading": "Vitamin D Calculator: Are You Getting Enough?",
+    "route": "/conditions/vitamin-d-calculator",
+    "title": "Vitamin D Daily Intake Reference",
+    "category": "conditions",
+    "related": [
+      {
+        "route": "/conditions/anemia-risk-checker",
+        "title": "Anemia Symptoms and Testing"
+      },
+      {
+        "route": "/conditions/thyroid-function-calculator",
+        "title": "Thyroid Lab Reference Range Comparison"
+      }
+    ]
+  },
+  {
+    "file": "07-body-fat-calculator.md",
+    "heading": "Body Fat Calculator: Military Circumference Equation Estimate",
+    "route": "/fitness/body-fat-calculator",
+    "title": "Body Composition Estimate",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/blog/bmi-vs-body-fat-which-matters",
+        "title": "BMI and Body-Fat Percentage"
+      },
+      {
+        "route": "/guides/how-to-measure-body-fat-at-home",
+        "title": "Measuring Body Fat at Home"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "08-calorie-deficit-calculator.md",
+    "heading": "Calorie Deficit Calculator: Understand the Arithmetic and Its Limits",
+    "route": "/fitness/calorie-deficit-calculator",
+    "title": "Calorie Difference Calculator",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/body-metrics/calorie-calculator-women-over-50",
+        "title": "Resting Energy Estimate for Women Ages 50\u201378"
+      },
+      {
+        "route": "/body-metrics/tdee-calculator-teens",
+        "title": "Teen Energy Needs \u2014 Guidance"
+      },
+      {
+        "route": "/fitness/tdee-calculator",
+        "title": "Total Daily Energy Expenditure Estimate"
+      }
+    ]
+  },
+  {
+    "file": "23-lean-body-mass-calculator.md",
+    "heading": "Lean Body Mass Calculator: Boer Equation and Interpretation",
+    "route": "/fitness/lean-body-mass-calculator",
+    "title": "Lean Body Mass Equation Estimate",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/body-metrics/ideal-weight-calculator",
+        "title": "Historical Weight Equation Comparison"
+      },
+      {
+        "route": "/fitness/one-rep-max-calculator",
+        "title": "One-repetition maximum estimate information"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "32-macro-calculator-pcos.md",
+    "heading": "PCOS Nutrition Guidance: Understanding Macros Without Invented Targets",
+    "route": "/fitness/macro-calculator-pcos",
+    "title": "PCOS Nutrition Guidance",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/fitness/macro-calculator",
+        "title": "Macronutrient Percentage Allocator"
+      },
+      {
+        "route": "/guides/keto-macros-how-to-calculate",
+        "title": "Keto Macro Calculator: Understanding the Arithmetic"
+      }
+    ]
+  },
+  {
+    "file": "06-macro-calculator.md",
+    "heading": "Macro Calculator: Convert Your Chosen Percentages to Grams",
+    "route": "/fitness/macro-calculator",
+    "title": "Macronutrient Percentage Allocator",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/blog/protein-how-much-you-need",
+        "title": "How Much Protein? U.S. Guidance and Exercise Research"
+      },
+      {
+        "route": "/fitness/macro-calculator-pcos",
+        "title": "PCOS Nutrition Guidance"
+      }
+    ]
+  },
+  {
+    "file": "19-one-rep-max-calculator.md",
+    "heading": "One Rep Max Calculator: Equations and Their Limits",
+    "route": "/fitness/one-rep-max-calculator",
+    "title": "One-repetition maximum estimate information",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/fitness/lean-body-mass-calculator",
+        "title": "Lean Body Mass Equation Estimate"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "14-protein-intake-calculator.md",
+    "heading": "Protein Intake Calculator: U.S. Guideline Reference",
+    "route": "/fitness/protein-intake-calculator",
+    "title": "Protein Intake Reference Calculator",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/guides/keto-macros-how-to-calculate",
+        "title": "Keto Macro Calculator: Understanding the Arithmetic"
+      },
+      {
+        "route": "/body-metrics/protein-needs-seniors",
+        "title": "Protein Reference for Healthy Older Adults"
+      },
+      {
+        "route": "/fitness/macro-calculator",
+        "title": "Macronutrient Percentage Allocator"
+      }
+    ]
+  },
+  {
+    "file": "05-tdee-calculator.md",
+    "heading": "TDEE Calculator: Understand an Energy Expenditure Estimate",
+    "route": "/fitness/tdee-calculator",
+    "title": "Total Daily Energy Expenditure Estimate",
+    "category": "fitness",
+    "related": [
+      {
+        "route": "/body-metrics/tdee-calculator-teens",
+        "title": "Teen Energy Needs \u2014 Guidance"
+      },
+      {
+        "route": "/body-metrics/bmr-calculator",
+        "title": "Resting Energy Estimate"
+      }
+    ]
+  },
+  {
+    "file": "guide-8-dpo-pregnancy-test.md",
+    "heading": "8 DPO Pregnancy Test: Can You Get a Positive This Early?",
+    "route": "/guides/8-dpo-pregnancy-test",
+    "title": "8 DPO Pregnancy Test \u2014 What an Early Result Means",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/guides/spotting-during-ovulation",
+        "title": "Spotting Around Ovulation: Causes and When to Seek Advice"
+      },
+      {
+        "route": "/pregnancy/hcg-doubling-time-calculator",
+        "title": "hCG Change and Doubling Time Calculator"
+      },
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      }
+    ]
+  },
+  {
+    "file": "guide-anxiety-vs-stress.md",
+    "heading": "Anxiety vs Stress: How to Tell the Difference",
+    "route": "/guides/anxiety-vs-stress-difference",
+    "title": "Anxiety vs Stress",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/mental-health/anxiety-self-assessment",
+        "title": "GAD-7 Anxiety Screening Questionnaire"
+      },
+      {
+        "route": "/blog/how-stress-affects-body",
+        "title": "Stress and the Body"
+      },
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      }
+    ]
+  },
+  {
+    "file": "guide-blood-sugar-levels-by-age.md",
+    "heading": "Blood Sugar Levels by Age: Diagnostic Ranges and Treatment Targets",
+    "route": "/guides/blood-sugar-levels-by-age",
+    "title": "Blood Sugar Tests: Diagnostic Ranges and Limits",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/guides/what-a1c-is-diabetic",
+        "title": "What A1C Level Is in the Diabetes Range?"
+      },
+      {
+        "route": "/conditions/cholesterol-ratio-calculator",
+        "title": "Cholesterol Ratio Calculator"
+      },
+      {
+        "route": "/conditions/a1c-blood-sugar-converter",
+        "title": "A1C Blood Sugar Converter"
+      }
+    ]
+  },
+  {
+    "file": "guide-bmr-vs-tdee.md",
+    "heading": "BMR vs TDEE: The Difference Explained",
+    "route": "/guides/bmr-vs-tdee-difference",
+    "title": "BMR vs TDEE \u2014 What Each Number Means",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/body-metrics/bmr-calculator",
+        "title": "Resting Energy Estimate"
+      },
+      {
+        "route": "/blog/understanding-tdee-complete-guide",
+        "title": "Understanding Total Daily Energy Expenditure"
+      },
+      {
+        "route": "/fitness/tdee-calculator",
+        "title": "Total Daily Energy Expenditure Estimate"
+      }
+    ]
+  },
+  {
+    "file": "guide-drinks-pregnancy.md",
+    "heading": "Drinks During Pregnancy: Caffeine, Tea, Soda and What to Avoid",
+    "route": "/guides/drinks-pregnancy",
+    "title": "Drinks During Pregnancy: Caffeine, Alcohol and Juice",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/alcohol",
+        "title": "Can I Drink Alcohol During Pregnancy?"
+      },
+      {
+        "route": "/pregnancy/safe-food/coffee",
+        "title": "Coffee and Caffeine During Pregnancy"
+      }
+    ]
+  },
+  {
+    "file": "guide-everyday-foods-pregnancy.md",
+    "heading": "Everyday Foods in Pregnancy: Fruits, Sweets and Pantry Staples",
+    "route": "/guides/everyday-foods-pregnancy",
+    "title": "Everyday Food Handling During Pregnancy",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/pre-made-salads",
+        "title": "Pre-Made Salads During Pregnancy: Product and Handling"
+      },
+      {
+        "route": "/pregnancy/safe-food/peanut-butter",
+        "title": "Peanut Butter During Pregnancy"
+      },
+      {
+        "route": "/guides/meat-deli-pregnancy",
+        "title": "Meat and Deli Foods During Pregnancy: Preparation Guide"
+      }
+    ]
+  },
+  {
+    "file": "guide-fish-seafood-pregnancy.md",
+    "heading": "Fish and Seafood During Pregnancy: Categories, Preparation and Limits",
+    "route": "/guides/fish-seafood-pregnancy",
+    "title": "Fish and Seafood During Pregnancy: FDA/EPA Categories",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food-checker",
+        "title": "Pregnancy Food Guide"
+      },
+      {
+        "route": "/pregnancy/safe-food/salmon",
+        "title": "Salmon During Pregnancy"
+      }
+    ]
+  },
+  {
+    "file": "guide-hcg-levels-by-week.md",
+    "heading": "HCG Levels by Week: What Your Pregnancy Test Numbers Mean",
+    "route": "/guides/hcg-levels-by-week",
+    "title": "hCG Levels by Week: Reference Examples and Limits",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/hcg-doubling-time-calculator",
+        "title": "hCG Change and Doubling Time Calculator"
+      },
+      {
+        "route": "/pregnancy/fetal-weight-percentile",
+        "title": "Understanding Fetal Weight Percentiles"
+      },
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      }
+    ]
+  },
+  {
+    "file": "guide-resting-heart-rate-by-age.md",
+    "heading": "Healthy Resting Heart Rate by Age: What's Normal and What's Not",
+    "route": "/guides/healthy-resting-heart-rate-by-age",
+    "title": "Resting Heart Rate by Age: References",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/conditions/cholesterol-ratio-calculator",
+        "title": "Cholesterol Ratio Calculator"
+      },
+      {
+        "route": "/conditions/a1c-blood-sugar-converter",
+        "title": "A1C Blood Sugar Converter"
+      }
+    ]
+  },
+  {
+    "file": "guide-measure-body-fat-at-home.md",
+    "heading": "How to Measure Body Fat at Home: 5 Methods Compared",
+    "route": "/guides/how-to-measure-body-fat-at-home",
+    "title": "Measuring Body Fat at Home",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/fitness/body-fat-calculator",
+        "title": "Body Composition Estimate"
+      },
+      {
+        "route": "/body-metrics/body-frame-size-calculator",
+        "title": "Body Frame Size Reference and Limits"
+      },
+      {
+        "route": "/body-metrics/bmi-calculator",
+        "title": "BMI Calculator"
+      }
+    ]
+  },
+  {
+    "file": "guide-keto-macros.md",
+    "heading": "Keto Macros: How to Understand the Calculation",
+    "route": "/guides/keto-macros-how-to-calculate",
+    "title": "Keto Macro Calculator: Understanding the Arithmetic",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/fitness/macro-calculator-pcos",
+        "title": "PCOS Nutrition Guidance"
+      },
+      {
+        "route": "/fitness/protein-intake-calculator",
+        "title": "Protein Intake Reference Calculator"
+      },
+      {
+        "route": "/fitness/macro-calculator",
+        "title": "Macronutrient Percentage Allocator"
+      }
+    ]
+  },
+  {
+    "file": "guide-meat-deli-pregnancy.md",
+    "heading": "Meat and Deli During Pregnancy: Preparation and Regional Guidance",
+    "route": "/guides/meat-deli-pregnancy",
+    "title": "Meat and Deli Foods During Pregnancy: Preparation Guide",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/peanut-butter",
+        "title": "Peanut Butter During Pregnancy"
+      },
+      {
+        "route": "/pregnancy/safe-food/steak",
+        "title": "Steak During Pregnancy: Cooking Temperature and Rest"
+      }
+    ]
+  },
+  {
+    "file": "guide-normal-gfr-by-age.md",
+    "heading": "What Is a Normal GFR for My Age: Understanding Kidney Function",
+    "route": "/guides/normal-gfr-by-age",
+    "title": "GFR by Age: Understanding eGFR",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/conditions/gfr-calculator",
+        "title": "Adult eGFR Calculator"
+      },
+      {
+        "route": "/conditions/kidney-function-calculator",
+        "title": "Adult eGFR Equation Calculator"
+      }
+    ]
+  },
+  {
+    "file": "36-understanding-tdee-complete-guide.md",
+    "heading": "Understanding TDEE: A Complete Guide to Estimates and Limits",
+    "route": "/blog/understanding-tdee-complete-guide",
+    "title": "Understanding Total Daily Energy Expenditure",
+    "category": "blog",
+    "related": [
+      {
+        "route": "/guides/bmr-vs-tdee-difference",
+        "title": "BMR vs TDEE \u2014 What Each Number Means"
+      },
+      {
+        "route": "/body-metrics/calorie-calculator-women-over-50",
+        "title": "Resting Energy Estimate for Women Ages 50\u201378"
+      },
+      {
+        "route": "/fitness/tdee-calculator",
+        "title": "Total Daily Energy Expenditure Estimate"
+      }
+    ]
+  },
+  {
+    "file": "guide-pregnancy-weight-gain-by-trimester.md",
+    "heading": "Pregnancy Weight Gain by Trimester: Reference Rates",
+    "route": "/guides/pregnancy-weight-gain-by-trimester",
+    "title": "Pregnancy Weight Gain by Trimester: Reference Rates",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/weight-gain-calculator",
+        "title": "Pregnancy Weight Gain Calculator"
+      },
+      {
+        "route": "/blog/pregnancy-weight-gain-science",
+        "title": "Pregnancy Weight Gain: Guidance and Limits"
+      }
+    ]
+  },
+  {
+    "file": "guide-prodromal-labor.md",
+    "heading": "Prodromal Labor: Contractions and When to Call",
+    "route": "/guides/prodromal-labor",
+    "title": "Prodromal Labor: Contractions and When to Call",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/contraction-timer",
+        "title": "Contraction Timer"
+      }
+    ]
+  },
+  {
+    "file": "guide-spotting-during-ovulation.md",
+    "heading": "Spotting Around Ovulation: What Timing Can Tell You",
+    "route": "/guides/spotting-during-ovulation",
+    "title": "Spotting Around Ovulation: Causes and When to Seek Advice",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/pregnancy/ovulation-calculator",
+        "title": "Ovulation Calculator: Estimated Fertile Window"
+      },
+      {
+        "route": "/guides/8-dpo-pregnancy-test",
+        "title": "8 DPO Pregnancy Test \u2014 What an Early Result Means"
+      },
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      }
+    ]
+  },
+  {
+    "file": "guide-what-a1c-is-diabetic.md",
+    "heading": "What A1C Is Considered Diabetic: Ranges, Confirmation and Test Limits",
+    "route": "/guides/what-a1c-is-diabetic",
+    "title": "What A1C Level Is in the Diabetes Range?",
+    "category": "guides",
+    "related": [
+      {
+        "route": "/conditions/a1c-blood-sugar-converter",
+        "title": "A1C Blood Sugar Converter"
+      },
+      {
+        "route": "/guides/blood-sugar-levels-by-age",
+        "title": "Blood Sugar Tests: Diagnostic Ranges and Limits"
+      }
+    ]
+  },
+  {
+    "file": "26-adhd-self-assessment.md",
+    "heading": "ADHD Self-Assessment: Official ASRS Scoring and Adult Evaluation",
+    "route": "/mental-health/adhd-self-assessment",
+    "title": "Adult ADHD Screening Guidance",
+    "category": "mental-health",
+    "related": [
+      {
+        "route": "/mental-health/sleep-calculator",
+        "title": "Sleep Calculator: Bedtime Planner"
+      },
+      {
+        "route": "/mental-health/postpartum-depression-screening",
+        "title": "Edinburgh Postnatal Depression Scale information"
+      },
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      }
+    ]
+  },
+  {
+    "file": "22-anxiety-self-assessment.md",
+    "heading": "Anxiety Self-Assessment (GAD-7): Scoring and Limits",
+    "route": "/mental-health/anxiety-self-assessment",
+    "title": "GAD-7 Anxiety Screening Questionnaire",
+    "category": "mental-health",
+    "related": [
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      },
+      {
+        "route": "/guides/anxiety-vs-stress-difference",
+        "title": "Anxiety vs Stress"
+      }
+    ]
+  },
+  {
+    "file": "21-burnout-quiz.md",
+    "heading": "Burnout Quiz Guide: Work-Related Exhaustion and Support",
+    "route": "/mental-health/burnout-quiz",
+    "title": "WHO Burnout Definition and Guidance",
+    "category": "mental-health",
+    "related": [
+      {
+        "route": "/blog/how-stress-affects-body",
+        "title": "Stress and the Body"
+      },
+      {
+        "route": "/mental-health/sleep-quality-calculator",
+        "title": "Sleep Duration and Efficiency Estimator"
+      },
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      }
+    ]
+  },
+  {
+    "file": "tool-postpartum-depression-screening.md",
+    "heading": "Postpartum Depression Screening (EPDS): Scoring, Follow-Up and Care",
+    "route": "/mental-health/postpartum-depression-screening",
+    "title": "Edinburgh Postnatal Depression Scale information",
+    "category": "mental-health",
+    "related": [
+      {
+        "route": "/mental-health/adhd-self-assessment",
+        "title": "Adult ADHD Screening Guidance"
+      },
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      }
+    ]
+  },
+  {
+    "file": "tool-sleep-calculator.md",
+    "heading": "Sleep Calculator: Plan Your Bedtime From Your Wake Time",
+    "route": "/mental-health/sleep-calculator",
+    "title": "Sleep Calculator: Bedtime Planner",
+    "category": "mental-health",
+    "related": [
+      {
+        "route": "/mental-health/sleep-quality-calculator",
+        "title": "Sleep Duration and Efficiency Estimator"
+      },
+      {
+        "route": "/mental-health/adhd-self-assessment",
+        "title": "Adult ADHD Screening Guidance"
+      },
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      }
+    ]
+  },
+  {
+    "file": "13-sleep-quality-calculator.md",
+    "heading": "Sleep Duration and Efficiency Calculator: Diary Estimate",
+    "route": "/mental-health/sleep-quality-calculator",
+    "title": "Sleep Duration and Efficiency Estimator",
+    "category": "mental-health",
+    "related": [
+      {
+        "route": "/mental-health/burnout-quiz",
+        "title": "WHO Burnout Definition and Guidance"
+      },
+      {
+        "route": "/mental-health/sleep-calculator",
+        "title": "Sleep Calculator: Bedtime Planner"
+      },
+      {
+        "route": "/mental-health/stress-level-test",
+        "title": "Perceived Stress Scale information"
+      }
+    ]
+  },
+  {
+    "file": "11-stress-level-test.md",
+    "heading": "Stress Level Test: Understanding the Perceived Stress Scale (PSS-10)",
+    "route": "/mental-health/stress-level-test",
+    "title": "Perceived Stress Scale information",
+    "category": "mental-health",
+    "related": [
+      {
+        "route": "/mental-health/postpartum-depression-screening",
+        "title": "Edinburgh Postnatal Depression Scale information"
+      },
+      {
+        "route": "/mental-health/anxiety-self-assessment",
+        "title": "GAD-7 Anxiety Screening Questionnaire"
+      }
+    ]
+  },
+  {
+    "file": "34-baby-growth-percentile-calculator.md",
+    "heading": "Baby Growth Percentile Calculator: WHO Weight-for-Age",
+    "route": "/pregnancy/baby-growth-percentile",
+    "title": "WHO Baby Weight-for-age Percentile",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/fetal-weight-percentile",
+        "title": "Understanding Fetal Weight Percentiles"
+      },
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      }
+    ]
+  },
+  {
+    "file": "25-contraction-timer.md",
+    "heading": "Contraction Timer: Record Duration and Start-to-Start Intervals",
+    "route": "/pregnancy/contraction-timer",
+    "title": "Contraction Timer",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/guides/prodromal-labor",
+        "title": "Prodromal Labor: Contractions and When to Call"
+      }
+    ]
+  },
+  {
+    "file": "02-due-date-calculator.md",
+    "heading": "Due Date Calculator: When Is My Baby Due?",
+    "route": "/pregnancy/due-date-calculator",
+    "title": "Due Date Calculator: LMP, Conception and IVF",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/baby-growth-percentile",
+        "title": "WHO Baby Weight-for-age Percentile"
+      },
+      {
+        "route": "/pregnancy/ivf-due-date-calculator",
+        "title": "IVF Due Date Calculator: Day 3 and Day 5"
+      }
+    ]
+  },
+  {
+    "file": "10-fetal-weight-percentile-calculator.md",
+    "heading": "Fetal Weight Percentile: Understanding Your Ultrasound Report",
+    "route": "/pregnancy/fetal-weight-percentile",
+    "title": "Understanding Fetal Weight Percentiles",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/guides/hcg-levels-by-week",
+        "title": "hCG Levels by Week: Reference Examples and Limits"
+      },
+      {
+        "route": "/pregnancy/baby-growth-percentile",
+        "title": "WHO Baby Weight-for-age Percentile"
+      },
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      }
+    ]
+  },
+  {
+    "file": "33-ivf-due-date-calculator.md",
+    "heading": "IVF Due Date Calculator: Day 3 & Day 5 Transfer Dating",
+    "route": "/pregnancy/ivf-due-date-calculator",
+    "title": "IVF Due Date Calculator: Day 3 and Day 5",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      },
+      {
+        "route": "/pregnancy/ovulation-calculator",
+        "title": "Ovulation Calculator: Estimated Fertile Window"
+      }
+    ]
+  },
+  {
+    "file": "03-hcg-doubling-time-calculator.md",
+    "heading": "HCG Doubling Time Calculator: Understand Arithmetic Change",
+    "route": "/pregnancy/hcg-doubling-time-calculator",
+    "title": "hCG Change and Doubling Time Calculator",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/guides/8-dpo-pregnancy-test",
+        "title": "8 DPO Pregnancy Test \u2014 What an Early Result Means"
+      },
+      {
+        "route": "/guides/hcg-levels-by-week",
+        "title": "hCG Levels by Week: Reference Examples and Limits"
+      },
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      }
+    ]
+  },
+  {
+    "file": "09-ovulation-calculator.md",
+    "heading": "Ovulation Calculator: Find Your Estimated Fertile Window",
+    "route": "/pregnancy/ovulation-calculator",
+    "title": "Ovulation Calculator: Estimated Fertile Window",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/ivf-due-date-calculator",
+        "title": "IVF Due Date Calculator: Day 3 and Day 5"
+      },
+      {
+        "route": "/guides/spotting-during-ovulation",
+        "title": "Spotting Around Ovulation: Causes and When to Seek Advice"
+      },
+      {
+        "route": "/pregnancy/due-date-calculator",
+        "title": "Due Date Calculator: LMP, Conception and IVF"
+      }
+    ]
+  },
+  {
+    "file": "17-pregnancy-safe-food-checker.md",
+    "heading": "Pregnancy Safe Food Checker: Preparation, Sources and Regional Advice",
+    "route": "/pregnancy/safe-food-checker",
+    "title": "Pregnancy Food Guide",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/sushi",
+        "title": "Sushi During Pregnancy: Raw and Cooked Fish"
+      },
+      {
+        "route": "/guides/fish-seafood-pregnancy",
+        "title": "Fish and Seafood During Pregnancy: FDA/EPA Categories"
+      }
+    ]
+  },
+  {
+    "file": "food-alcohol.md",
+    "heading": "Alcohol During Pregnancy: Guidance and What to Do After Exposure",
+    "route": "/pregnancy/safe-food/alcohol",
+    "title": "Can I Drink Alcohol During Pregnancy?",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/matcha",
+        "title": "Matcha During Pregnancy: Caffeine Guidance"
+      },
+      {
+        "route": "/guides/drinks-pregnancy",
+        "title": "Drinks During Pregnancy: Caffeine, Alcohol and Juice"
+      }
+    ]
+  },
+  {
+    "file": "food-blue-cheese.md",
+    "heading": "Can I Eat Blue Cheese During Pregnancy? Pasteurization Guide",
+    "route": "/pregnancy/safe-food/blue-cheese",
+    "title": "Blue Cheese During Pregnancy: Heating and Guidance",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/soft-cheese",
+        "title": "Soft Cheese During Pregnancy: Type and Preparation"
+      }
+    ]
+  },
+  {
+    "file": "food-cod.md",
+    "heading": "Cod During Pregnancy: Fish Category and Preparation",
+    "route": "/pregnancy/safe-food/cod",
+    "title": "Cod During Pregnancy",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/tuna",
+        "title": "Tuna During Pregnancy: FDA/EPA Categories"
+      },
+      {
+        "route": "/pregnancy/safe-food/sushi",
+        "title": "Sushi During Pregnancy: Raw and Cooked Fish"
+      },
+      {
+        "route": "/pregnancy/safe-food-checker",
+        "title": "Pregnancy Food Guide"
+      }
+    ]
+  },
+  {
+    "file": "food-coffee.md",
+    "heading": "Coffee During Pregnancy: Caffeine Guidance, Amounts and Uncertainty",
+    "route": "/pregnancy/safe-food/coffee",
+    "title": "Coffee and Caffeine During Pregnancy",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/guides/drinks-pregnancy",
+        "title": "Drinks During Pregnancy: Caffeine, Alcohol and Juice"
+      },
+      {
+        "route": "/pregnancy/safe-food/matcha",
+        "title": "Matcha During Pregnancy: Caffeine Guidance"
+      }
+    ]
+  },
+  {
+    "file": "food-eggs.md",
+    "heading": "Eggs During Pregnancy: Cooking, Regional Advice and Choline",
+    "route": "/pregnancy/safe-food/eggs",
+    "title": "Eggs During Pregnancy: Cooking and Handling",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/steak",
+        "title": "Steak During Pregnancy: Cooking Temperature and Rest"
+      },
+      {
+        "route": "/pregnancy/safe-food/pre-made-salads",
+        "title": "Pre-Made Salads During Pregnancy: Product and Handling"
+      },
+      {
+        "route": "/guides/meat-deli-pregnancy",
+        "title": "Meat and Deli Foods During Pregnancy: Preparation Guide"
+      }
+    ]
+  },
+  {
+    "file": "food-matcha.md",
+    "heading": "Matcha During Pregnancy: Caffeine, Product Information and Evidence Limits",
+    "route": "/pregnancy/safe-food/matcha",
+    "title": "Matcha During Pregnancy: Caffeine Guidance",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/coffee",
+        "title": "Coffee and Caffeine During Pregnancy"
+      },
+      {
+        "route": "/pregnancy/safe-food/alcohol",
+        "title": "Can I Drink Alcohol During Pregnancy?"
+      },
+      {
+        "route": "/guides/drinks-pregnancy",
+        "title": "Drinks During Pregnancy: Caffeine, Alcohol and Juice"
+      }
+    ]
+  },
+  {
+    "file": "food-peanut-butter.md",
+    "heading": "Can I Eat Peanut Butter During Pregnancy? Allergy & Safety Guide",
+    "route": "/pregnancy/safe-food/peanut-butter",
+    "title": "Peanut Butter During Pregnancy",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/guides/everyday-foods-pregnancy",
+        "title": "Everyday Food Handling During Pregnancy"
+      },
+      {
+        "route": "/guides/meat-deli-pregnancy",
+        "title": "Meat and Deli Foods During Pregnancy: Preparation Guide"
+      }
+    ]
+  },
+  {
+    "file": "food-pre-made-salads.md",
+    "heading": "Can I Eat Pre-Made Salads During Pregnancy? Listeria Risk Explained",
+    "route": "/pregnancy/safe-food/pre-made-salads",
+    "title": "Pre-Made Salads During Pregnancy: Product and Handling",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/eggs",
+        "title": "Eggs During Pregnancy: Cooking and Handling"
+      },
+      {
+        "route": "/guides/everyday-foods-pregnancy",
+        "title": "Everyday Food Handling During Pregnancy"
+      },
+      {
+        "route": "/guides/meat-deli-pregnancy",
+        "title": "Meat and Deli Foods During Pregnancy: Preparation Guide"
+      }
+    ]
+  },
+  {
+    "file": "food-salmon.md",
+    "heading": "Can I Eat Salmon During Pregnancy? Safety, Mercury, and Benefits",
+    "route": "/pregnancy/safe-food/salmon",
+    "title": "Salmon During Pregnancy",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/guides/fish-seafood-pregnancy",
+        "title": "Fish and Seafood During Pregnancy: FDA/EPA Categories"
+      },
+      {
+        "route": "/pregnancy/safe-food/tuna",
+        "title": "Tuna During Pregnancy: FDA/EPA Categories"
+      },
+      {
+        "route": "/pregnancy/safe-food-checker",
+        "title": "Pregnancy Food Guide"
+      }
+    ]
+  },
+  {
+    "file": "food-soft-cheese.md",
+    "heading": "Can I Eat Soft Cheese During Pregnancy? Pasteurization & Safety Guide",
+    "route": "/pregnancy/safe-food/soft-cheese",
+    "title": "Soft Cheese During Pregnancy: Type and Preparation",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/blue-cheese",
+        "title": "Blue Cheese During Pregnancy: Heating and Guidance"
+      }
+    ]
+  },
+  {
+    "file": "food-steak.md",
+    "heading": "Can I Eat Steak During Pregnancy? Safety Guide",
+    "route": "/pregnancy/safe-food/steak",
+    "title": "Steak During Pregnancy: Cooking Temperature and Rest",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/guides/meat-deli-pregnancy",
+        "title": "Meat and Deli Foods During Pregnancy: Preparation Guide"
+      },
+      {
+        "route": "/pregnancy/safe-food/eggs",
+        "title": "Eggs During Pregnancy: Cooking and Handling"
+      }
+    ]
+  },
+  {
+    "file": "food-sushi.md",
+    "heading": "Can I Eat Sushi During Pregnancy? Raw vs. Cooked Guide",
+    "route": "/pregnancy/safe-food/sushi",
+    "title": "Sushi During Pregnancy: Raw and Cooked Fish",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/cod",
+        "title": "Cod During Pregnancy"
+      },
+      {
+        "route": "/pregnancy/safe-food-checker",
+        "title": "Pregnancy Food Guide"
+      }
+    ]
+  },
+  {
+    "file": "food-tuna.md",
+    "heading": "Can You Eat Tuna While Pregnant? Mercury Limits by Type",
+    "route": "/pregnancy/safe-food/tuna",
+    "title": "Tuna During Pregnancy: FDA/EPA Categories",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/pregnancy/safe-food/salmon",
+        "title": "Salmon During Pregnancy"
+      },
+      {
+        "route": "/pregnancy/safe-food/cod",
+        "title": "Cod During Pregnancy"
+      },
+      {
+        "route": "/pregnancy/safe-food-checker",
+        "title": "Pregnancy Food Guide"
+      }
+    ]
+  },
+  {
+    "file": "01-pregnancy-weight-gain-calculator.md",
+    "heading": "Pregnancy Weight Gain Calculator: Total Ranges and Weekly References",
+    "route": "/pregnancy/weight-gain-calculator",
+    "title": "Pregnancy Weight Gain Calculator",
+    "category": "pregnancy",
+    "related": [
+      {
+        "route": "/blog/pregnancy-nutrition-guide",
+        "title": "Pregnancy Nutrition: Reference Intakes and Limits"
+      },
+      {
+        "route": "/guides/pregnancy-weight-gain-by-trimester",
+        "title": "Pregnancy Weight Gain by Trimester: Reference Rates"
+      }
+    ]
+  }
+]

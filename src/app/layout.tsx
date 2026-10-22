@@ -56,6 +56,7 @@ export const metadata: Metadata = {
 const ORGANIZATION_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://prohealthit.com/#organization",
   name: "ProHealthIt",
   url: "https://prohealthit.com",
   logo: "https://prohealthit.com/og-image.png",
@@ -66,12 +67,14 @@ const ORGANIZATION_SCHEMA = {
 const WEBSITE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": "https://prohealthit.com/#website",
   name: "ProHealthIt",
   url: "https://prohealthit.com",
   description:
     "Free health calculators and evidence-based guides for pregnancy, fitness, body metrics, mental health, and medical conditions.",
   publisher: {
     "@type": "Organization",
+  "@id": "https://prohealthit.com/#organization",
     name: "ProHealthIt",
   },
 };

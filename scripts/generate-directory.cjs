@@ -1,0 +1,13 @@
+const fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const resources=JSON.parse(fs.readFileSync(path.join(root,'src/lib/resource-directory.json'),'utf8')).filter(r=>r.live);
+const articles=JSON.parse(fs.readFileSync(path.join(root,'src/lib/article-directory.json'),'utf8'));
+const labels={calculator:'Calculation tool',guide:'Information guide',tracker:'Observation tracker',search:'Guide search',questionnaire:'Screening questionnaire'};
+const lines=['# ProHealthIt','','> Educational health tools and source-linked information. Read each page’s method, population, units and limitations. This is not medical advice or independent clinical validation.','','## Directories','- [Tools and information guides](https://prohealthit.com/tools)','- [Guides](https://prohealthit.com/guides)','- [Articles](https://prohealthit.com/blog)','- [Author and editorial process](https://prohealthit.com/about)','- [Medical disclaimer](https://prohealthit.com/disclaimer)','','## Listed resources'];
+for(const r of resources)lines.push(`- [${r.name}](https://prohealthit.com/${r.category}/${r.slug}): ${labels[r.kind]}. ${r.desc}`);
+lines.push('','## Further reading');
+const listed=new Set(resources.map(r=>`/${r.category}/${r.slug}`));
+for(const a of articles)if(!listed.has(a.route))lines.push(`- [${a.title}](https://prohealthit.com${a.route})`);
+lines.push('','## Scope','Information guides do not administer a calculator or questionnaire. Calculation outputs and reference ranges are not diagnoses, treatment decisions or personal targets. Source links and regional qualifications are provided on individual pages.','');
+fs.writeFileSync(path.join(root,'public/llms.txt'),lines.join('\n'));
+console.log(`Generated directory: ${resources.length} resources, ${articles.length} article routes.`);

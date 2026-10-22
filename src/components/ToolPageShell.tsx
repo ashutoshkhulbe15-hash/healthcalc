@@ -149,6 +149,7 @@ export function ToolPageShell({
             <AuthorByline lastUpdated={lastUpdated} />
           </div>
 
+          <div className="flex gap-4 my-3 text-sm"><a href="#page-content" className="text-brand-700 underline">Go to tool or guidance</a><a href="#article-content" className="text-brand-700 underline">Read the full guide</a></div>
           {/* Feature chips */}
           <div className="flex gap-2.5 flex-wrap">
             {features.map((f) => (
@@ -167,7 +168,7 @@ export function ToolPageShell({
 
       {/* Main content */}
       <div className="bg-slate-50 -mt-1">
-        <div className="max-w-[1060px] mx-auto px-4 sm:px-6 py-8">
+        <div id="page-content" className="max-w-[1060px] mx-auto px-4 sm:px-6 py-6 scroll-mt-20">
           {children}
 
           <SourcesNote />

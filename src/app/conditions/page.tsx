@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { TOOLS } from "@/lib/data";
+import { TOOLS, resourceLabel } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Health Conditions — Health Guides & Tools",
@@ -41,7 +41,7 @@ export default function CategoryPage() {
                 className="no-underline bg-white rounded-[14px] p-6 border border-slate-200 hover:border-opacity-60 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-slate-200/50 transition-all">
                 <h3 className="text-[17px] font-bold text-slate-900 mb-2 leading-snug">{t.name}</h3>
                 <p className="text-sm text-slate-500 leading-relaxed mb-3">{t.desc}</p>
-                <span className="text-[13px] font-bold text-brand-600">Calculator + Guide →</span>
+                <span className="text-[13px] font-bold text-brand-600">{resourceLabel(t.kind)} →</span>
               </Link>
             ))}
           </div>

@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { CATEGORIES, TOOLS, getCategoryBySlug } from "@/lib/data";
+import { CATEGORIES, TOOLS, getCategoryBySlug, resourceLabel } from "@/lib/data";
 
 export default function HomePage() {
   const [activeCat, setActiveCat] = useState("All");
@@ -28,7 +28,7 @@ export default function HomePage() {
             </span>
           </h1>
           <p className="text-lg text-slate-500 leading-relaxed max-w-[520px] mb-9">
-            In-depth health guides paired with interactive tools. Every topic comes with expert-level articles, visual results, and citations from WHO, NIH, and peer-reviewed research.
+            Explore educational health guides and interactive tools. Read the source links, calculation methods and limitations alongside each topic.
           </p>
           <div className="flex gap-3 flex-wrap">
             <Link href="/tools" className="no-underline px-6 py-3 rounded-[10px] bg-gradient-to-br from-brand-600 to-brand-500 text-white text-[15px] font-semibold hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-600/30 transition-all">
@@ -45,11 +45,11 @@ export default function HomePage() {
       <section className="bg-slate-900">
         <div className="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-12 py-7 flex justify-between flex-wrap gap-5">
           {[
-            { num: "118", label: "Health Pages", icon: "📖" },
-            { num: "238K", label: "Words of Health Guides", icon: "📖" },
+            { num: String(liveTools.length), label: "Listed tools and guides", icon: "📖" },
+            { num: String(liveTools.filter(t => t.kind === "guide").length), label: "Information-only resources", icon: "📖" },
             { num: "WHO/NIH", label: "Sources Include WHO, NIH, ACOG", icon: "🏛️" },
-            { num: "40", label: "Interactive Tools", icon: "📊" },
-            { num: "< 2s", label: "Load Time", icon: "⚡" },
+            { num: String(liveTools.filter(t => t.kind === "calculator").length), label: "Calculation tools", icon: "📊" },
+            { num: String(CATEGORIES.length), label: "Topic categories", icon: "🗂️" },
           ].map((s) => (
             <div key={s.label} className="flex items-center gap-3 flex-1 min-w-[160px]">
               <span className="text-[22px]">{s.icon}</span>
@@ -77,7 +77,7 @@ export default function HomePage() {
                 <div className="text-[32px] mb-2.5">{c.icon}</div>
                 <div className="text-[16px] font-bold text-slate-900 mb-1">{c.name}</div>
                 <div className="text-[13px] text-slate-500 leading-snug mb-2">{c.desc}</div>
-                <div className="text-xs font-semibold" style={{ color: c.accent }}>{c.tools} tools →</div>
+                <div className="text-xs font-semibold" style={{ color: c.accent }}>{liveTools.filter(t => t.category === c.slug).length} resources →</div>
               </button>
             ))}
           </div>
@@ -92,10 +92,10 @@ export default function HomePage() {
               <div className="inline-block px-3 py-1 rounded-md bg-pink-50 text-xs font-bold text-pink-700 uppercase tracking-wider mb-4">Featured Guide</div>
               <h2 className="text-[30px] font-extrabold text-slate-900 leading-[1.15] tracking-tight mb-4">Pregnancy Weight Gain: Your Complete Guide</h2>
               <p className="text-[16px] text-slate-500 leading-relaxed mb-5">
-                Understand healthy pregnancy weight gain week by week with IOM guidelines. Read our evidence-based guide, then use the interactive tracker to see where you stand with visual charts and personalized ranges.
+                Read the sources and limits behind pregnancy weight-gain references. The calculator reports entered weight change and population reference ranges; it does not assess whether a pregnancy is healthy.
               </p>
               <div className="flex gap-4 mb-6 flex-wrap">
-                {["📖 Evidence-based guide", "📈 Interactive tracker", "👶 Twin support"].map((f) => (
+                {["📖 Source-linked guide", "📊 Entered weight change", "👶 Singleton and twin references"].map((f) => (
                   <span key={f} className="text-[13px] text-slate-600 font-medium">{f}</span>
                 ))}
               </div>
@@ -105,25 +105,16 @@ export default function HomePage() {
             </div>
             {/* Preview */}
             <div className="bg-slate-50 rounded-2xl border border-slate-200 p-6">
-              <div className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">Preview</div>
+              <div className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">Illustrative entries — not a medical assessment</div>
               <div className="grid grid-cols-2 gap-2.5 mb-4">
-                {[{ l: "Weight gain", v: "7.0 kg" }, { l: "Target range", v: "5.0–7.0 kg" }, { l: "BMI Category", v: "Normal" }, { l: "Week", v: "24" }].map((m) => (
+                {[{ l: "Example starting weight", v: "60.0 kg" }, { l: "Example current weight", v: "67.0 kg" }, { l: "Arithmetic change", v: "+7.0 kg" }, { l: "Meaning", v: "Entered difference" }].map((m) => (
                   <div key={m.l} className="bg-white rounded-[10px] p-3 border border-slate-200">
                     <div className="text-[11px] text-slate-400">{m.l}</div>
                     <div className="text-[17px] font-bold text-slate-900 mt-0.5">{m.v}</div>
                   </div>
                 ))}
               </div>
-              <div className="bg-white rounded-[10px] p-3.5 border border-slate-200">
-                <div className="flex justify-between text-xs text-slate-400 mb-1.5">
-                  <span>Week 24 progress</span>
-                  <span className="text-brand-600 font-semibold">On track ✓</span>
-                </div>
-                <div className="relative h-2 bg-slate-200 rounded-full">
-                  <div className="absolute left-[36%] w-[28%] h-full bg-green-100 rounded-full" />
-                  <div className="absolute left-[62%] -top-1 w-4 h-4 rounded-full bg-brand-600 border-[3px] border-white shadow -translate-x-1/2" />
-                </div>
-              </div>
+              <p className="text-sm text-slate-600">67 − 60 = 7 kg. This invented example demonstrates subtraction. It supplies no personal target or “on track” assessment.</p>
             </div>
           </div>
         </div>
@@ -137,7 +128,7 @@ export default function HomePage() {
               <h2 className="text-2xl font-extrabold text-slate-900 mb-1">
                 {activeCat === "All" ? "All Calculators & Tools" : `${getCategoryBySlug(activeCat)?.name} Guides`}
               </h2>
-              <p className="text-sm text-slate-400">{filtered.length} tools available — each with an in-depth guide</p>
+              <p className="text-sm text-slate-400">{filtered.length} resources — check the label for the available task</p>
             </div>
             {activeCat !== "All" && (
               <button onClick={() => setActiveCat("All")} className="text-[13px] text-brand-600 bg-brand-50 border border-brand-100 rounded-lg px-4 py-2 font-semibold hover:bg-brand-100 transition-colors">
@@ -162,10 +153,9 @@ export default function HomePage() {
                   <h3 className="text-[17px] font-bold text-slate-900 mb-2 leading-snug">{t.name}</h3>
                   <p className="text-sm text-slate-500 leading-relaxed mb-3.5">{t.desc}</p>
                   <div className="flex items-center justify-between">
-                    <span className="text-[13px] font-bold text-brand-600">{t.live ? "Calculator + Guide →" : "Coming soon"}</span>
+                    <span className="text-[13px] font-bold text-brand-600">{resourceLabel(t.kind)} →</span>
                     <div className="flex gap-1">
-                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-brand-50 text-brand-600 font-semibold">Tool</span>
-                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 font-semibold">Tool</span>
+                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-brand-50 text-brand-600 font-semibold">{resourceLabel(t.kind)}</span>
                     </div>
                   </div>
                 </Link>
@@ -207,12 +197,12 @@ export default function HomePage() {
         <div className="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-12 py-16 md:py-20">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-[26px] font-extrabold text-slate-900 tracking-tight mb-3">Built on published science, not guesswork</h2>
+              <h2 className="text-[26px] font-extrabold text-slate-900 tracking-tight mb-3">Methods, sources and limitations</h2>
               <p className="text-[15px] text-slate-500 leading-relaxed mb-5">
-                Every calculator uses established, peer-reviewed formulas — Mifflin-St Jeor for TDEE, IOM guidelines for pregnancy, WHO growth standards for child development. We cite the exact equation and the original paper on every page.
+                Pages explain their methods, reference sources and limits. Some tools apply published equations or reference data; others perform entered-value arithmetic or record observations. Information guides do not run a calculator.
               </p>
               <p className="text-[15px] text-slate-500 leading-relaxed">
-                Our articles pull information exclusively from authoritative sources: WHO, NIH, ACOG, Mayo Clinic, and PubMed studies. Every key claim is cross-referenced against at least two major medical references.
+                Follow the source links on each page to see the applicable population and guidance. Published references and software tests do not establish independent clinical validation of this website. Read our author and editorial information on the About page.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-3">
@@ -237,7 +227,7 @@ export default function HomePage() {
       <section className="bg-white">
         <div className="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-12 py-16 md:py-20 text-center">
           <h2 className="text-[30px] font-extrabold text-slate-900 tracking-tight mb-3">Ready to understand your numbers?</h2>
-          <p className="text-[16px] text-slate-500 max-w-[440px] mx-auto mb-7">Pick a calculator, get your results, and read the science behind them. Free, forever.</p>
+          <p className="text-[16px] text-slate-500 max-w-[440px] mx-auto mb-7">Choose a tool or information guide, then read its sources and limitations. No signup required.</p>
           <Link href="/tools" className="no-underline inline-block px-8 py-3.5 rounded-xl bg-gradient-to-br from-brand-600 to-brand-500 text-white text-[16px] font-bold hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-600/30 transition-all">
             Explore All Calculators & Guides →
           </Link>
