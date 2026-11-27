@@ -8,6 +8,7 @@ const out=process.env.TEST_ARTIFACT_DIR||'test-artifacts';fs.mkdirSync(out,{recu
  await context.route('**/*',r=>new URL(r.request().url()).origin===base?r.continue():r.abort());
  const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
  const open=async route=>{assert.equal((await page.goto(base+route)).status(),200);await page.locator('h1').waitFor();};
+ await open('/contact');await page.waitForTimeout(300);assert.ok(await page.getByRole('link',{name:'hello@prohealthit.com',exact:true}).isVisible());assert.match(await page.locator('main').innerText(),/Based in India/);assert.deepEqual(errors,[],'Contact page must hydrate without runtime errors');
  const result=()=>page.getByRole('region',{name:'Calculation results'});
  const fill=async(label,value)=>page.getByLabel(label,{exact:true}).fill(value);
  await open('/fitness/lean-body-mass-calculator');await page.evaluate(()=>{window.auditEvents=[];window.gtag=(...args)=>window.auditEvents.push(args);});await fill('Weight (kg)','80');await fill('Height (cm)','180');await page.getByRole('button',{name:'Calculate equation estimate',exact:true}).click();await result().waitFor();assert.match(await result().innerText(),/61\.4 kg/);assert.doesNotMatch(await result().innerText(),/-126345|NaN|Infinity/);
